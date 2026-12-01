@@ -1,0 +1,33 @@
+html{
+    background-color: lightblue;
+}
+
+header{
+    font-size: 50px;
+    color: green;
+
+}
+
+img{
+    width: 100px;
+    height: 90px;
+    padding: 30px;
+    
+}
+
+p{
+    font-size: 25px;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+}
+
+h4{
+    text-align: center;
+
+}
+
+button{
+    text-align: center;
+    color: purple;
+
+}
